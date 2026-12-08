@@ -99,8 +99,8 @@
         {
           "type": "git",
           "url": "https://github.com/pyfa-org/Pyfa.git",
-          "tag": "v2.70.1",
-          "commit": "7e6b50c096e73da9bd9ef3e2a2f6075412e643b3",
+          "tag": "v2.71.0",
+          "commit": "3cc02d7950dae3059b32614212d889277d332d65",
           "x-checker-data": {
             "type": "json",
             "url": "https://api.github.com/repos/pyfa-org/Pyfa/releases/latest",
